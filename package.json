@@ -1,0 +1,24 @@
+{
+  "name": "avalanche",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Avalanche — sideloaded MV3 content-blocking extension for Chrome. Containment protocols for the modern web.",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/scottnowers/avalanche#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scottnowers/avalanche.git"
+  },
+  "bugs": {
+    "url": "https://github.com/scottnowers/avalanche/issues"
+  },
+  "packageManager": "pnpm@11.24.0",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      dev-tooling:
+        dependency-type: development
+    ignore:
+      # Per-category engines are serialized by one version and loaded by another:
+      # these move together, by hand, followed by `make update-lists`.
+      - dependency-name: '@ghostery/adblocker*'
+      - dependency-name: '@ghostery/trackerdb'
+      # v6 dropped the declarative converter this project uses (ADR-0002).
+      - dependency-name: '@adguard/tsurlfilter'
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

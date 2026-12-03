@@ -1,0 +1,14 @@
+# gitleaks config — default rules apply; repo-specific allowlist below.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Generated filter artifacts contain high-entropy strings that are not secrets"
+paths = [
+  '''apps/extension/assets/rulesets/.*\.json''',
+  '''apps/extension/assets/engines/.*\.engine''',
+  '''apps/extension/assets/trackerdb\.engine''',
+  '''apps/extension/assets/non-blocking-rules\.json''',
+  '''apps/extension/assets/lists\.lock\.json''',
+  '''pnpm-lock\.yaml''',
+]

@@ -1,0 +1,34 @@
+# --- node ---
+node_modules/
+*.tsbuildinfo
+
+# --- build output ---
+dist/
+tmp/
+
+# --- reference clones (study only, never committed) ---
+reference/
+
+# --- filter list fetch cache ---
+.cache/
+
+# --- env / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- misc ---
+.DS_Store
+*.log
+
+# --- local agent / editor state (machine-specific, never committed) ---
+.claude/settings.local.json
+.claude/worktrees/
+.codegraph/
+.vscode/
+.idea/
+
+# --- un-ignore ---
+# A contributor's global gitignore may carry a `[Bb]in/` (.NET) rule that would swallow scripts/bin/.
+!scripts/bin/
+!scripts/bin/**

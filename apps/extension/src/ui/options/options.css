@@ -1,0 +1,149 @@
+.options {
+  display: flex;
+  min-height: 100vh;
+}
+
+.rail {
+  width: 240px;
+  flex: none;
+  background: var(--surface-page);
+  border-right: 1px solid var(--border);
+  padding: 24px 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.rail .brand {
+  padding: 0 20px 24px;
+}
+.rail nav {
+  display: flex;
+  flex-direction: column;
+}
+.rail nav button {
+  text-align: left;
+  padding: 10px 20px;
+  font: 400 14px var(--font-body);
+  color: var(--text-2);
+  border-left: 3px solid transparent;
+}
+.rail nav button:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+.rail nav button.active {
+  background: var(--surface-panel);
+  border-left-color: var(--portal-blue);
+  color: var(--text);
+}
+.rail .rail-footer {
+  margin-top: auto;
+  padding: 16px 20px 0;
+  font: 500 9px var(--font-display);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.content {
+  flex: 1;
+  max-width: 920px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+.stat-card {
+  padding: 16px;
+}
+.stat-card .label {
+  display: block;
+  margin-bottom: 8px;
+}
+.stat-card .value {
+  font: 700 30px var(--font-mono);
+  color: var(--text);
+  line-height: 1.1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.stat-card .value.small {
+  font-size: 18px;
+}
+[data-theme='glados'] .stat-card .value {
+  color: var(--portal-blue);
+}
+
+.list-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 13px;
+}
+.list-row:last-child {
+  border-bottom: none;
+}
+.list-row .name {
+  font-weight: 500;
+}
+.list-row .meta {
+  margin-left: auto;
+  font: 400 12px var(--font-mono);
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.form-row:last-child {
+  border-bottom: none;
+}
+.form-row .info {
+  flex: 1;
+}
+.form-row .info .name {
+  font-weight: 600;
+  font-size: 14px;
+}
+.form-row .info .desc {
+  font-size: 12px;
+  color: var(--text-2);
+  margin-top: 2px;
+}
+
+.add-form {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+}
+.add-form .input {
+  flex: 1;
+}
+
+.mono-cell {
+  font: 400 12px var(--font-mono);
+}
+.danger-link {
+  color: var(--red);
+  font-size: 12px;
+}
+.section-note {
+  font-size: 12px;
+  color: var(--text-2);
+}

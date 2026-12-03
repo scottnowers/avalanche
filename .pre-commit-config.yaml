@@ -1,0 +1,29 @@
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: 107a41827bb6698dbbff756b2300537774a1d84c # frozen: v8.24.3
+    hooks:
+      - id: gitleaks
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: cef0300fd0fc4d2a87a85fa2093c6b283ea36f4b # frozen: v5.0.0
+    hooks:
+      - id: end-of-file-fixer
+        exclude: '^apps/extension/assets/'
+      - id: trailing-whitespace
+        exclude: '^apps/extension/assets/'
+      - id: check-merge-conflict
+
+  - repo: local
+    hooks:
+      - id: prettier
+        name: prettier
+        entry: pnpm exec prettier --check
+        language: system
+        types_or: [javascript, ts, tsx, css, json, yaml, markdown]
+        exclude: '^(apps/extension/assets/|reference/|pnpm-lock\.yaml)'
+      - id: no-hand-edited-artifacts
+        name: generated artifacts must come from filter-compiler
+        entry: scripts/bin/check-artifacts.sh
+        language: system
+        files: '^apps/extension/assets/(rulesets/|engines/|trackerdb\.engine|non-blocking-rules\.json|manifest\.json|lists\.lock\.json)'
+        pass_filenames: false

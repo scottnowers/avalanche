@@ -1,0 +1,7 @@
+dist/
+node_modules/
+reference/
+.cache/
+pnpm-lock.yaml
+apps/extension/assets/
+tmp/

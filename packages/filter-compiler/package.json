@@ -1,0 +1,37 @@
+{
+  "name": "@avalanche/filter-compiler",
+  "private": true,
+  "version": "0.1.0",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/scottnowers/avalanche#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scottnowers/avalanche.git",
+    "directory": "packages/filter-compiler"
+  },
+  "bugs": {
+    "url": "https://github.com/scottnowers/avalanche/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "compile:all": "tsx src/cli.ts all",
+    "lint": "tsc --noEmit && eslint src",
+    "format": "eslint --fix src || true",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@adguard/tsurlfilter": "5.0.1",
+    "@ghostery/adblocker": "2.18.2",
+    "@ghostery/scriptlets": "github:ghostery/scriptlets#519306eca19521e1d13b71085bcedfae913b3dda",
+    "@ghostery/trackerdb": "1.0.932"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "eslint": "^9.35.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.42.0",
+    "vitest": "^4.1.11"
+  }
+}

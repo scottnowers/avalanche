@@ -1,0 +1,369 @@
+{
+  "fetchedAt": "2026-12-03T19:05:46.114Z",
+  "sources": {
+    "easylist": {
+      "title": "EasyList",
+      "url": "https://easylist.to/easylist/easylist.txt",
+      "homepage": "https://easylist.to",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "trusted": false,
+      "sha256": "06042146e7da1bacbdc50dcac6273bd0139b89bfe90cb0f6326051f9ac899b1a",
+      "bytes": 2110026,
+      "category": "ads"
+    },
+    "ublock-filters": {
+      "title": "uBlock filters",
+      "url": "https://ublockorigin.github.io/uAssetsCDN/filters/filters.min.txt",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "GPL-3.0",
+      "trusted": true,
+      "sha256": "3c9e378fda3a20149a48c79b5f7b9e39fb628d2fd791739d95c0fc05334ef65a",
+      "bytes": 1936182,
+      "category": "ads"
+    },
+    "ublock-quick-fixes": {
+      "title": "uBlock filters — quick fixes",
+      "url": "https://ublockorigin.github.io/uAssetsCDN/filters/quick-fixes.min.txt",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "GPL-3.0",
+      "trusted": true,
+      "sha256": "321ebe4bcfd9b63e8074a73ac9ce1e745afe488e9a6a2410983584635a4b08e2",
+      "bytes": 73146,
+      "category": "ads"
+    },
+    "ublock-unbreak": {
+      "title": "uBlock filters — unbreak",
+      "url": "https://ublockorigin.github.io/uAssetsCDN/filters/unbreak.min.txt",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "GPL-3.0",
+      "trusted": true,
+      "sha256": "bd0667dc749c46d0c3c29ae5d9c5e036876d3f7df2d3534ec2390f1de3c4b4cd",
+      "bytes": 178907,
+      "category": "ads"
+    },
+    "easyprivacy": {
+      "title": "EasyPrivacy",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "homepage": "https://easylist.to",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "trusted": false,
+      "sha256": "dff577b5cff9f9427bbe0d3b2167ba3934f0a7c516411fb2facb2f0032922b93",
+      "bytes": 1526452,
+      "category": "privacy"
+    },
+    "ublock-privacy": {
+      "title": "uBlock filters — privacy",
+      "url": "https://ublockorigin.github.io/uAssetsCDN/filters/privacy.min.txt",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "GPL-3.0",
+      "trusted": true,
+      "sha256": "d6b617b45e5dd5153ad96c1338c74b7b601ab45686c846b88d11e748c362479e",
+      "bytes": 140903,
+      "category": "privacy"
+    },
+    "peter-lowe": {
+      "title": "Peter Lowe's Ad and tracking server list",
+      "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=0&mimetype=plaintext",
+      "homepage": "https://pgl.yoyo.org/adservers/",
+      "license": "McRae GPL (non-commercial)",
+      "trusted": false,
+      "sha256": "e1d433861736fb8cc12086478dfa6eb4746f7f9cea1659443706670b24ebdec6",
+      "bytes": 70849,
+      "category": "privacy"
+    },
+    "fanboy-annoyance": {
+      "title": "Fanboy's Annoyance List (incl. Social + Cookie)",
+      "url": "https://secure.fanboy.co.nz/fanboy-annoyance.txt",
+      "homepage": "https://easylist.to",
+      "license": "CC BY 3.0",
+      "trusted": false,
+      "sha256": "c35f59b2672d0426a91ca2b396857dcd30c8fb81c797c213d6475562f9b5ecc6",
+      "bytes": 2190910,
+      "category": "annoyances"
+    },
+    "ublock-annoyances": {
+      "title": "uBlock filters — annoyances",
+      "url": "https://ublockorigin.github.io/uAssetsCDN/filters/annoyances.min.txt",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "GPL-3.0",
+      "trusted": true,
+      "sha256": "69f717e862f7c4fee533b78bf239edd26d9c2b3d9d7104cc8756b9d341a0bd65",
+      "bytes": 294523,
+      "category": "annoyances"
+    },
+    "urlhaus-online": {
+      "title": "Online Malicious URL Blocklist (URLhaus)",
+      "url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-online.txt",
+      "homepage": "https://gitlab.com/malware-filter/urlhaus-filter",
+      "license": "CC0-1.0 (data) / MIT",
+      "trusted": false,
+      "sha256": "cbc3174105fb1d6ce0ce9121d3a23dc868d0b9efdf0a1fa6e1c8101beed88a16",
+      "bytes": 13033098,
+      "category": "malware"
+    },
+    "ublock-badware": {
+      "title": "uBlock filters — badware risks",
+      "url": "https://ublockorigin.github.io/uAssetsCDN/filters/badware.min.txt",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "GPL-3.0",
+      "trusted": true,
+      "sha256": "86ca9bed9cff6c2d815a26b7d12d01a70f80688da6af2b84694eae90bbd57455",
+      "bytes": 164385,
+      "category": "malware"
+    },
+    "easylist-germany": {
+      "title": "EasyList Germany",
+      "url": "https://easylist.to/easylistgermany/easylistgermany.txt",
+      "homepage": "https://easylist.to",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "trusted": false,
+      "sha256": "0f8744886fde9c1203917f2328ab294eeb56704abbe83d4735469ecfb6fb4c1a",
+      "bytes": 283075,
+      "category": "regional-de"
+    },
+    "liste-fr": {
+      "title": "Liste FR",
+      "url": "https://easylist-downloads.adblockplus.org/liste_fr.txt",
+      "homepage": "https://forums.lanik.us/viewforum.php?f=91",
+      "license": "CC BY-SA 3.0",
+      "trusted": false,
+      "sha256": "6dc24a9bc839f7a431901790c462f7399a0feb6db29f427851cfec750380f202",
+      "bytes": 442879,
+      "category": "regional-fr"
+    },
+    "easylist-spanish": {
+      "title": "EasyList Spanish",
+      "url": "https://easylist-downloads.adblockplus.org/easylistspanish.txt",
+      "homepage": "https://easylist.to",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "trusted": false,
+      "sha256": "518c32bb1a5907df071c71d226ef5e577d8c1710b17485a5191c55bdb1f0cd62",
+      "bytes": 128859,
+      "category": "regional-es"
+    },
+    "easylist-italy": {
+      "title": "EasyList Italy",
+      "url": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
+      "homepage": "https://easylist.to",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "trusted": false,
+      "sha256": "af3999d7beb4e559660ab8f8acdf6931cb34ed0a7173918fe7d98f01e060270d",
+      "bytes": 190554,
+      "category": "regional-it"
+    },
+    "easylist-dutch": {
+      "title": "EasyList Dutch",
+      "url": "https://easylist-downloads.adblockplus.org/easylistdutch.txt",
+      "homepage": "https://easylist.to",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "trusted": false,
+      "sha256": "229f5d9c08f739bf38d79f9fb8eba2c88634242f32c519b4d78cb4079aeedaf5",
+      "bytes": 69559,
+      "category": "regional-nl"
+    },
+    "adguard-japanese": {
+      "title": "AdGuard Japanese filter (uBO build)",
+      "url": "https://filters.adtidy.org/extension/ublock/filters/7.txt",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters",
+      "license": "GPL-3.0",
+      "trusted": false,
+      "sha256": "8a765505f4d573a824f40d8353dd8347e843fa196a83fff04c7563ed99371b76",
+      "bytes": 760484,
+      "category": "regional-jp"
+    }
+  },
+  "rulesets": {
+    "ads": {
+      "rules": 57596,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 5089,
+      "sampleErrors": [
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"1\" and rule \"||svonm.com/hd-main.js$script,redirect=hd-main.js,domain=kicker.de|myspass.de|spielaffe.de|tele5.de\": $redirect modifier is invalid",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"1\" and rule \"||popads.net/pop.js$script,redirect=popads.net.js\": $redirect modifier is invalid",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"1\" and rule \"||static.xx.fbcdn.net/rsrc.php/v*.js$script,replace=/var n=s\\(t\\.call\\(JSON\\.parse\\)\\),/return false;var n=s(t.call(JSON.parse)),/\": Cannot read properties of undefined (reading 'replace')",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"1\" and rule \"*$popunder,domain=realgfporn.com\": Unknown modifier: popunder",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"1\" and rule \"$image,third-party,denyallow=cdn77.org|fpbns.net|globalcdn.co|others-cdn.com|rncdn7.com|sb-cd.com|stream.highwebmedia.com|thumb.live.mmcdn.com|upsiloncdn.net|xvideos-cdn.com|youjizz.com|ypncdn.com,from=pussyspace.com|pussyspace.net\": Unknown modifier: from=pussyspace.com|pussyspace.net"
+      ]
+    },
+    "privacy": {
+      "rules": 61577,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 389,
+      "sampleErrors": [
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"2\" and rule \"||static.chartbeat.com/js/chartbeat.js$redirect=chartbeat.js,script\": $redirect modifier is invalid",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"2\" and rule \"||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script\": $redirect modifier is invalid",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"2\" and rule \"||google-analytics.com/cx/api.js$script,redirect=google-analytics.com/cx/api.js:5\": $redirect modifier is invalid",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"2\" and rule \"||googletagservices.com/tag/js/gpt.js$script,xmlhttprequest,redirect=googletagservices.com/gpt.js:5\": $redirect modifier is invalid",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"2\" and rule \"||scorecardresearch.com/beacon.js$script,redirect=scorecardresearch.com/beacon.js:5\": $redirect modifier is invalid"
+      ]
+    },
+    "annoyances": {
+      "rules": 4325,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 67,
+      "sampleErrors": [
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"3\" and rule \"||facebook.com/api/graphql/$xmlhttprequest,~third-party,replace=/,\"category_sensitive\"[^\\n]+?\"follow_button\":\\{\"__typename\":\"CometFeedStoryFollowButtonStrategy\"[^\\n]+\"cursor\":\"[^\"]+\"\\}/}/g,domain=web.facebook.com|www.facebook.com\": Cannot read properties of undefined (reading 'replace')",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"3\" and rule \"||l.facebook.com/l.php?u=$document,urlskip=?u\": Unknown modifier: urlskip=?u",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"3\" and rule \"||l.instagram.com/?u=$document,urlskip=?u\": Unknown modifier: urlskip=?u",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"3\" and rule \"/^https:\\/\\/[a-z0-9]+\\.[a-z]{2,}\\/blast\\.js$/$script,~third-party,strict1p,to=~gov|~edu\": Unknown modifier: strict1p",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"3\" and rule \"||a.pub.network/*/pubfig.min.js^$redirect=freestar_pubfig.js\": $redirect modifier is invalid"
+      ]
+    },
+    "malware": {
+      "rules": 30000,
+      "regexRules": 0,
+      "limited": 1,
+      "errors": 226,
+      "sampleErrors": [
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"4\" and rule \"$document,ipaddress=185.100.85.248\": Unknown modifier: ipaddress=185.100.85.248",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"4\" and rule \"||guildpass.one^$document,reason=malicious\": Unknown modifier: reason=malicious",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"4\" and rule \"||top^$document,ipaddress=13.143.164.28\": Unknown modifier: ipaddress=13.143.164.28",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"4\" and rule \"||digital^$document,ipaddress=13.143.164.28\": Unknown modifier: ipaddress=13.143.164.28",
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"4\" and rule \"||fitgirl-repacks.$all,from=~fitgirl-repacks.site,to=~fitgirl-repacks.site\": Unknown modifier: from=~fitgirl-repacks.site"
+      ]
+    },
+    "regional-de": {
+      "rules": 2183,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 87,
+      "sampleErrors": [
+        "Unknown error during conversion rule to AG syntax: Expected '<unknown-token>', but got '<)-token>'",
+        "Regex is unsupported: \"/^https?:\\/\\/.*\\/[a-z0-9A-Z_]{2,15}\\.(php|jx|jsx|1ph|jsf|jz|jsm|j$)/$image,script,subdocument,domain=beeg-pornos.com|besterpornos.com|deinesexfilme.com|deutsche-sexfilme.net|deutschsex.com|einfachtitten.com|gutesexfilme.com|hd-pornos.info|hd-sexfilme.com|lesbenhd.com|meinyouporn.com|nurxxx.mobi|pornoaffe.com|pornoente.tv|pornofisch.com|pornohammer.com|pornohans.com|pornohirsch.net|pornojenny.com|pornoklinge.com|pornotom.com|pornotommy.com|pornozebra.com|sexente.com|sexvideos-hd.com|tube8-pornos.com|xhamster-sexvideos.com|xnxx-porno.com\"",
+        "Regex is unsupported: \"/^https?:\\/\\/.*\\/.*(sw[0-9a-z._-]|\\.notify\\.).*/$script,domain=hammerporno.xxx\"",
+        "Regex is unsupported: \"/^https?:\\/\\/[0-9a-z]{8,}\\.com\\/.*/$~media,~subdocument,third-party,domain=190.115.18.20|aniworld.to|kinoger.to|megakino.co|serien.cam|serienstream.to|topstreamfilm.live\"",
+        "Regex is unsupported: \"/^https?:\\/\\/[0-9a-z]{8,}\\.xyz\\/.*/$~media,third-party,domain=kinoger.com|megakino.co|topstreamfilm.live\""
+      ]
+    },
+    "regional-fr": {
+      "rules": 10150,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 737,
+      "sampleErrors": [
+        "Error during creating indexed rule with hash: Cannot create IRule from filter \"6\" and rule \"$webrtc,domain=11anim.com|ajplugins.com|animeid.tv|animekb.net|animeland.tv|animezone.pl|avgle.com|blizzboygames.net|bonstreams.net|centrum-dramy.pl|cinemitas.com|cmacapps.com|crictime.com|crictime.is|datpiff.com|ddl.to|ddownload.com|deltabit.co|deportesmax.info|descargas2020.com|djs.sk|dropapk.com|dualpaste.net|ebookdz.com|fileone.tv|fluvore.com|fullmatchesandshows.com|gamestorrent.co|ganool123.com|gtaall.com|gum-gum-streaming.com|imagenesmy.com|imgazure.com|istream2watch.com|ithepiratebay.com|javher.com|jheberg.net|kooralive.info|lafmacun.net|larati.net|leitor.net|modsbase.com|netiap.com|nicoblog.org|o2tvseries.com|oceanoffgames.com|onion.ly|ovid.tv|pcgamestorrents.com|peeplink.in|planete-bd.org|planetfools.com|reactor.cc|readmanga.today|rojadirecta.fr|senmanga.com|sharemods.com|sherlockonline.ru|shippuden.tv|shrink-service.it|sintelevisor.com|solarmovie.one|srt.am|stream2watch.org|streamcdn.to|streamhunter.top|tarjetarojatvonline.com|theappguruz.com|thevid.net|thevid.tv|torlock.com|torlock2.com|tubetitties.com|uii.io|ukpass.co|upload.ee|upvid.host|veehd.com|vertelevisor.com|vidoza.co|vidoza.net|vidshare.tv|wstream.to|xclusivejams.com|xfilesharing.com|xvideosharing.com|zipansion.com|zone-ebook.com\": Unknown modifier: webrtc",
+        "Regex is unsupported: \"/^https?:\\/\\/(www\\.)?([a-z0-9]{3,16}\\.)?[a-z0-9]{5,32}\\.([a-z]{2,8})\\/([a-z0-9]{2,4}\\/){3}[a-f0-9]{32}\\.js$/$script,xmlhttprequest\"",
+        "Regex is unsupported: \"/^https?:\\/\\/(www\\.)?([a-z0-9]{5,32}\\.)([a-z]{2,8})\\/[0-9a-f]{32}\\/invoke\\.js$/$script,xmlhttprequest\"",
+        "Network rule with explicitly enabled $popup modifier is not supported",
+        "Network rule with explicitly enabled $popup modifier is not supported"
+      ]
+    },
+    "regional-es": {
+      "rules": 619,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 78,
+      "sampleErrors": [
+        "Regex is unsupported: \"/^https?:\\/\\/[0-9a-z]{8,}\\.com\\/.*/$~media,third-party,domain=animeonline.ninja|animeyt.es|compupaste.com|cuevana2.cyou|gnula24.xyz|henaojara2.com|mangamovil.net|megaepubsgratis.com|mejortorrent.cc|mundoepub3.com|pelisplus.top|pelisplushd.nu|pirlotv.fr|pirlotvonline.org|pormega.com|rojadirectaenvivo.club|rojadirectatv.tv|seriesly.top|shadowrangers.live|shadowrangers.net|telenovelas-turcas.com.es|tomatomatela.com|verblackclover.com|verboruto.online|xn--solopeliculasespaol-c4b.com\"",
+        "Regex is unsupported: \"/^https?:\\/\\/[0-9a-z]{8,}\\.xyz\\/.*/$~media,third-party,domain=abismalonshort.blogspot.com|animeonline.ninja|cinehax.com|gnula.nu|gnula.se|nickelodeonplus.online|pormega.com|seriesperu.com|telenovelas-turcas.com.es|verificandoarch2.blogspot.com|verificarhuman.blogspot.com\"",
+        "Regex is unsupported: \"/^https?:\\/\\/([a-z0-9]{8,10}\\.)?[a-z0-9]{5,14}\\.(com|bid|online|top|club)\\/([a-z0-9]{2}\\/){3}[a-f0-9]{32}\\.js$/$script,third-party\"",
+        "Regex is unsupported: \"/^https?:\\/\\/[0-9a-z]{8,}.[0-9a-z]{8,}\\.com\\//$script,domain=animefenix.com|hispasexy.org|manga-mx.com|serielatinobobesponja.com|series-de.online\"",
+        "Regex is unsupported: \"/^https?:\\/\\/[a-z0-9]+\\.cloudfront\\.net\\/\\?[a-z]{5}\\=\\d{6}$/$script,third-party\""
+      ]
+    },
+    "regional-it": {
+      "rules": 1132,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 25,
+      "sampleErrors": [
+        "Regex is unsupported: \"/^https?:\\/\\/[0-9a-z]{8,}\\.com\\/.*/$script,third-party,xmlhttprequest,domain=animeunity.so|onepiecepower.com|pepperlive.info\"",
+        "Regex is unsupported: \"/^https?:\\/\\/.*\\/.*sw[0-9._].*/$script,domain=mrpornogratis.it|pornototale.com\"",
+        "Regex is unsupported: \"/^https?:\\/\\/.*\\/[a-z0-9A-Z_]{2,15}\\.(php|jx|jsx|1ph|jsf|jz|jsm|j$)/$image,script,subdocument,domain=amoreporno.com|clipdisesso.com|culonudo.com|peneporno.com|pornoamica.com|pornocategorie.com|pornoculi.com|pornotreno.com|sessoromantico.com\"",
+        "Network rule with explicitly enabled $popup modifier is not supported",
+        "Network rule with explicitly enabled $popup modifier is not supported"
+      ]
+    },
+    "regional-nl": {
+      "rules": 468,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 5,
+      "sampleErrors": [
+        "Regex is unsupported: \"/^https?:\\/\\/.*\\/[a-z0-9A-Z_]{2,15}\\.(php|jx|jsx|1ph|jsf|jz|jsm|j$)/$image,script,subdocument,domain=hetepornoclips.com|pornwereld.com\"",
+        "Non-categorized error during a conversion rule (index - 5849, id - 1551649347)",
+        "Network rule with explicitly enabled $popup modifier is not supported",
+        "Network rule with explicitly enabled $popup modifier is not supported",
+        "Network rule with explicitly enabled $popup modifier is not supported"
+      ]
+    },
+    "regional-jp": {
+      "rules": 2237,
+      "regexRules": 0,
+      "limited": 0,
+      "errors": 79,
+      "sampleErrors": [
+        "Regex is unsupported: \"/^https:\\/\\/(?:jp|[a-vx-z][a-z]{2})?\\.?[a-z-]{5,14}\\.(?:com|top)\\/category\\/(?=[0-9a-z]{0,15}[A-Z])[0-9A-Za-z]{16}\\?$/$document\"",
+        "Regex is unsupported: \"/^https:\\/\\/(?:jp|[a-vx-z][a-z]{2})?\\.?[a-z-]{5,14}\\.(?:com|top)\\/detail\\/(?=[0-9a-z]{0,19}[A-Z])[0-9A-Za-z]{18,20}\\?$/$document\"",
+        "Regex is unsupported: \"/\\.com\\/(?:[a-z]{2,}-)+p-\\d{4,6}\\.html\\?(?:page_source|prevRef|re[fl])=/$document,match-case\"",
+        "Regex is unsupported: \"/^https:\\/\\/(?:(?!www)[a-z]{3,}\\.)?[0-9a-z\\-]{3,}\\.(?:com|net|org)\\/index\\.php\\?main_page=product_info&?(?:stl=\\d|referer=[0-9a-f]+)?&(?:cPath|products_id)=/$document\"",
+        "Regex is unsupported: \"/^https?:\\/\\/(?:j[ap]|qq)\\d{4,8}\\.[a-z]{6,8}\\.[a-z]{2,10}\\//$document,to=agency|art|asia|auction|bar|beauty|beer|best|biz|bond|business|cam|cards|casa|click|cloud|coupons|courses|cv|digital|diy|fashion|food|forum|gay|guru|hair|info|life|live|living|link|ltd|my|ooo|property|pw|qpon|republican|rocks|run|sale|sbs|services|shop|skin|store|studio|support|surf|tattoo|tech|today|top|uno|watch|work,match-case\""
+      ]
+    }
+  },
+  "engines": {
+    "ads": {
+      "cosmeticFilters": 42325,
+      "bytes": 2495829
+    },
+    "privacy": {
+      "cosmeticFilters": 405,
+      "bytes": 78581
+    },
+    "annoyances": {
+      "cosmeticFilters": 52880,
+      "bytes": 2712765
+    },
+    "regional-de": {
+      "cosmeticFilters": 3619,
+      "bytes": 214433
+    },
+    "regional-fr": {
+      "cosmeticFilters": 3463,
+      "bytes": 145233
+    },
+    "regional-es": {
+      "cosmeticFilters": 1930,
+      "bytes": 103953
+    },
+    "regional-it": {
+      "cosmeticFilters": 3029,
+      "bytes": 170905
+    },
+    "regional-nl": {
+      "cosmeticFilters": 1025,
+      "bytes": 55613
+    },
+    "regional-jp": {
+      "cosmeticFilters": 9756,
+      "bytes": 645737
+    }
+  },
+  "artifacts": {
+    "rulesets/ads.json": "b3cc4fb6686080799f34bf73d23c41d89e13e9e91998da258db12b4acf68b773",
+    "engines/ads.engine": "20e8cafb9025578b879e2b9dc540eb4358d5c47cb0fc923d8db1d886252debf9",
+    "rulesets/privacy.json": "d2a59153b305759f7332f49c09a32d7a9a1bbcff8f02ab530bc4914c4f199e59",
+    "engines/privacy.engine": "8da53a473c33c3f5d7bcf8fa75cb8c3bc406cbb91dc801b08d93a3d43e425335",
+    "rulesets/annoyances.json": "f55eab6ea1d4788221f70416b4df08912ab61a2cf6c1253189ad63c7d17d8304",
+    "engines/annoyances.engine": "ab0f5fec620b42b9d4e5fa7dc696370fe5812e8b3452536e9abd9f121d6d620d",
+    "rulesets/malware.json": "d7db50d281bcdf2f7835aaff6bb677701749e7fa22741f4e673a9e99ca95fa9f",
+    "rulesets/regional-de.json": "ad98cb4a501ab7a3e2c07dd621a3f72d5d3dfcca94777d544492c92429ded7cb",
+    "engines/regional-de.engine": "fc1c6a86423d1ce8e3b3fc22998c55a1d17b22df4142738c6967b9e65ae373ce",
+    "rulesets/regional-fr.json": "872fd350104fa7f6c740f2f1fee7c0392944213252b6f4424d5300b1bba860e3",
+    "engines/regional-fr.engine": "991a55d1714d1a5396999b7d450a2c553bd0476be1e0267b85e39f556a3ea1fd",
+    "rulesets/regional-es.json": "d079511b6d3ec22f43b01a90aba05f454c4d8b465a5c733bc2562b5015df9319",
+    "engines/regional-es.engine": "18d1d325ed6d56d0e36802d9c7d7c007707c22b4e89425497af00e2aae736718",
+    "rulesets/regional-it.json": "d8e63c9320f255733a8b7d9ddec60adb67a9e91a5adba0be2722a7493e88d9e1",
+    "engines/regional-it.engine": "64bee6a04df112bc0b2962c4ddff52f84eb256ede2b35e7c791b470e3c3d6bbd",
+    "rulesets/regional-nl.json": "b423ea4c9c88b8e6485d56e61ff1a18ffc8ce1676162e0020e0b304bdfb3ec59",
+    "engines/regional-nl.engine": "7b5fa2d49655df0c7d3fee10b49016e9ff95c50068712413154683e23b9e643b",
+    "rulesets/regional-jp.json": "884e59d3adbe3d5acc6f2373df341d6076ed2dd6c89d0f5493bd11b6578b3b97",
+    "engines/regional-jp.engine": "ea9927309e6307e488749082347233c158b83f02b7725536285bad096000fc11",
+    "non-blocking-rules.json": "546c2eadfcbad4796ca6a967954d8f3f801940a3387170bf7be2467376120e91",
+    "trackerdb.engine": "c61c835cf55eb19994def94c67fbc80f949d378f821930b9618d3e50ee618d3f",
+    "manifest.json": "af632ab427eb37c4bf67e674b2e7d4c8614e15ef8ce2c38ef127a2f3a3cde56b"
+  }
+}

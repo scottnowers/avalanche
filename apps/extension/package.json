@@ -1,0 +1,44 @@
+{
+  "name": "@avalanche/extension",
+  "private": true,
+  "version": "0.1.0",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/scottnowers/avalanche#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scottnowers/avalanche.git",
+    "directory": "apps/extension"
+  },
+  "bugs": {
+    "url": "https://github.com/scottnowers/avalanche/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node --experimental-strip-types build.mts",
+    "dev": "node --experimental-strip-types build.mts --watch",
+    "lint": "tsc --noEmit && eslint src",
+    "format": "eslint --fix src || true",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ghostery/adblocker": "2.18.2",
+    "@ghostery/adblocker-content": "2.18.2",
+    "@ghostery/adblocker-extended-selectors": "2.18.2",
+    "@ghostery/scriptlets": "github:ghostery/scriptlets#519306eca19521e1d13b71085bcedfae913b3dda",
+    "@ghostery/trackerdb": "1.0.932",
+    "preact": "^10.29.8",
+    "tldts-experimental": "^7.4.11"
+  },
+  "devDependencies": {
+    "@fontsource/barlow-condensed": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@types/chrome": "^0.1.12",
+    "@types/node": "^22.20.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.35.0",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.42.0",
+    "vitest": "^4.1.11"
+  }
+}

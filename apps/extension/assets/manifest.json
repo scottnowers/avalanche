@@ -1,0 +1,108 @@
+{
+  "manifest_version": 3,
+  "name": "Avalanche",
+  "description": "Containment protocols for the modern web. Sideloaded content blocker.",
+  "homepage_url": "https://github.com/scottnowers/avalanche",
+  "version": "0.1.0",
+  "minimum_chrome_version": "121",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "scripting",
+    "storage",
+    "alarms",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content-cosmetics.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ads",
+        "enabled": true,
+        "path": "rulesets/ads.json"
+      },
+      {
+        "id": "privacy",
+        "enabled": true,
+        "path": "rulesets/privacy.json"
+      },
+      {
+        "id": "annoyances",
+        "enabled": true,
+        "path": "rulesets/annoyances.json"
+      },
+      {
+        "id": "malware",
+        "enabled": true,
+        "path": "rulesets/malware.json"
+      },
+      {
+        "id": "regional-de",
+        "enabled": false,
+        "path": "rulesets/regional-de.json"
+      },
+      {
+        "id": "regional-fr",
+        "enabled": false,
+        "path": "rulesets/regional-fr.json"
+      },
+      {
+        "id": "regional-es",
+        "enabled": false,
+        "path": "rulesets/regional-es.json"
+      },
+      {
+        "id": "regional-it",
+        "enabled": false,
+        "path": "rulesets/regional-it.json"
+      },
+      {
+        "id": "regional-nl",
+        "enabled": false,
+        "path": "rulesets/regional-nl.json"
+      },
+      {
+        "id": "regional-jp",
+        "enabled": false,
+        "path": "rulesets/regional-jp.json"
+      }
+    ]
+  },
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "options_page": "options/index.html"
+}

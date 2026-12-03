@@ -1,0 +1,59 @@
+/* Avalanche design tokens — Aperture test-chamber system.
+   Light (Standard Mode) on :root; GLaDOS Mode overrides via [data-theme]. */
+
+:root {
+  /* raw palette (never themed) */
+  --portal-blue: #4eb3e8;
+  --portal-blue-dark: #1a6fa0;
+  --portal-blue-tint: #c8e9f7;
+  --portal-orange: #f17a2e;
+  --portal-orange-dark: #b85e1a;
+  --portal-orange-tint: #fdebd8;
+  --green: #22c55e;
+  --green-dark: #166534;
+  --green-tint: #dcfce7;
+  --red: #ef4444;
+  --red-dark: #991b1b;
+  --red-tint: #fee2e2;
+  --amber: #f59e0b;
+  --amber-dark: #854d0e;
+  --amber-tint: #fef9c3;
+
+  /* semantic — Standard Mode */
+  --surface-page: #f5f5f0;
+  --surface-panel: #ffffff;
+  --surface-header: #f5f5f0;
+  --surface-hover: #e8eaed;
+  --surface-raised: #ffffff;
+  --border: #d1d5db;
+  --border-subtle: #e8eaed;
+  --text: #0d0d0d;
+  --text-2: #6b7280;
+  --text-muted: #9ca3af;
+  --text-on-accent: #ffffff;
+  --link: #1a6fa0; /* blue TEXT uses the dark variant for contrast */
+  --accent: var(--portal-blue);
+  --sysmsg: #1a6fa0;
+  --shadow-panel: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --radius: 2px;
+
+  --font-display: 'Barlow Condensed', -apple-system, sans-serif;
+  --font-body: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+}
+
+[data-theme='glados'] {
+  --surface-page: #0d1117;
+  --surface-panel: #1c2126;
+  --surface-header: #161b22;
+  --surface-hover: #252d35;
+  --surface-raised: #252d35;
+  --border: #2d3748;
+  --border-subtle: #2d3748;
+  --text: #f0f4f8;
+  --text-2: #94a3b8;
+  --text-muted: #4a5568;
+  --link: #4eb3e8; /* glows against the dark */
+  --sysmsg: #4eb3e8;
+  --shadow-panel: none;
+}

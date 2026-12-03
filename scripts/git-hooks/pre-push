@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# pre-push — lint and test before anything leaves the machine.
+cd "$(git rev-parse --show-toplevel)"
+make lint test
+# Every release the lockfile pins must be covered by a Bitbison grant (maintainers' machines).
+make deps-check
