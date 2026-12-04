@@ -27,7 +27,7 @@
     "@ghostery/scriptlets": "github:ghostery/scriptlets#519306eca19521e1d13b71085bcedfae913b3dda",
     "@ghostery/trackerdb": "1.0.932",
     "preact": "^10.29.8",
-    "tldts-experimental": "^7.4.11"
+    "tldts-experimental": "^7.6.4"
   },
   "devDependencies": {
     "@fontsource/barlow-condensed": "^5.2.5",
