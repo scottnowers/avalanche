@@ -30,15 +30,15 @@
     "tldts-experimental": "^7.4.11"
   },
   "devDependencies": {
-    "@fontsource/barlow-condensed": "^5.2.5",
-    "@fontsource/inter": "^5.2.5",
-    "@fontsource/jetbrains-mono": "^5.2.5",
-    "@types/chrome": "^0.1.12",
-    "@types/node": "^22.20.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
-    "eslint": "^9.35.0",
-    "typescript": "^5.9.2",
-    "typescript-eslint": "^8.42.0",
-    "vitest": "^4.1.11"
+    "eslint": "^10.16.0",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
   }
 }
