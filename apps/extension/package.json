@@ -26,7 +26,7 @@
     "@ghostery/adblocker-extended-selectors": "2.18.2",
     "@ghostery/scriptlets": "github:ghostery/scriptlets#519306eca19521e1d13b71085bcedfae913b3dda",
     "@ghostery/trackerdb": "1.0.932",
-    "preact": "^10.29.8",
+    "preact": "^11.3.0",
     "tldts-experimental": "^7.4.11"
   },
   "devDependencies": {
